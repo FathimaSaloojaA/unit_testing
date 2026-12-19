@@ -1,5 +1,5 @@
 function isavailable(slot,bookedslots){
-    return !bookedslots.includes(slot)
+    return bookedslots.includes(slot)
 }
 
 export default isavailable
